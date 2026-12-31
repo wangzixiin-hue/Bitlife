@@ -1,0 +1,19 @@
+{
+  "name": "Ultimate Life Simulator",
+  "short_name": "LifeSim",
+  "description": "Simulasi kehidupan modern berbahasa Indonesia dengan karier, ekonomi, NPC otonom, dan Dynasty Mode.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
